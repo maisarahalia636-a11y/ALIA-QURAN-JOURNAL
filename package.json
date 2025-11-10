@@ -1,0 +1,14 @@
+{
+  "name": "quran-journal",
+  "version": "1.0.1",
+  "description": "Electron Quran Journal - corrected, ready to run. Home + Journal + About. Pastel blue theme, Poppins font.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^25.0.0"
+  },
+  "author": "Alia",
+  "license": "MIT"
+}

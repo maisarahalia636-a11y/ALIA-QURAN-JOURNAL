@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://api.alquran.cloud https://fonts.googleapis.com https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quran Journal — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <span class="logo">📖</span>
+      <h1>Quran Journal</h1>
+    </div>
+    <div class="nav-right">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="journal.html" class="nav-link">My Journal</a>
+      <a href="about.html" class="nav-link">About</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Explore the Surahs</h2>
+      <p class="lead">Search and browse all surahs from the Qur'an. Click any surah to view details or add a journal entry in My Journal.</p>
+    </section>
+
+    <section class="search-area">
+      <input id="searchBar" type="text" placeholder="🔍 Search surah by name or number..." />
+    </section>
+
+    <section class="table-area">
+      <table id="surahTable" class="surah-table" aria-label="Surah list">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Name</th>
+            <th>Translation</th>
+            <th>Ayahs</th>
+            <th>Revelation</th>
+          </tr>
+        </thead>
+        <tbody id="surahList">
+          <!-- Filled by JS -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">Made with 💙 • Quran Journal</footer>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
